@@ -1,62 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mohammad Afhamisis</title>
-    <style>
-        body {
-            font-family: monospace;
-            background-color: black;
-            color: green; /* Matrix green color */
-            overflow: hidden;
-            margin: 0;
-        }
-        #text {
-            position: absolute;
-            top: 50%;
-            left: 10%;
-            transform: translate(-10%, -50%);
-            white-space: pre-wrap;
-            text-align: left-side;
-            text-shadow: 0 0 1px green, 0 0 2px green, 0 0 3px green, 0 0 4px green, 0 0 5px green;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mohammad Afhamisis — research in satellite communications, IoT and non-terrestrial networks.">
+<title>Mohammad Afhamisis | Space & Connectivity</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.2.1/dist/reveal.css">
+<style>
+:root{--accent:#70dffb;--muted:#a2b3c9;--r-main-font:system-ui,sans-serif;--r-main-color:#eef5ff;--r-background-color:transparent;--r-link-color:#70dffb;--r-controls-color:#70dffb;--r-progress-color:#70dffb}
+*{box-sizing:border-box}body{margin:0;background:#030813;color:#eef5ff;font-family:system-ui,sans-serif}#space{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 75% 48%,#112c47 0%,#060e20 45%,#030813 80%)}#space canvas{display:block;width:100%;height:100%}#fallback{position:absolute;width:min(42vw,60vh);aspect-ratio:1;right:9%;top:50%;transform:translateY(-50%);border-radius:50%;background:#123a64 url('https://cdn.jsdelivr.net/npm/three-globe@2.31.1/example/img/earth-blue-marble.jpg') repeat-x center/200% 100%;box-shadow:inset -50px -12px 85px #000b,0 0 45px #48baff55;animation:rotate 65s linear infinite}@keyframes rotate{to{background-position:200% center}}.reveal{position:relative;z-index:2}.reveal .slides{text-align:left}.reveal h1,.reveal h2,.reveal h3{margin:0;color:#f5f8ff;line-height:1.08;letter-spacing:-.04em}.reveal h1{font-size:76px;font-weight:650}.reveal h2{font-size:57px;font-weight:620}.reveal h3{font-size:25px;letter-spacing:-.02em}.reveal p{font-size:25px;line-height:1.55;color:var(--muted);margin:18px 0}.eyebrow{font-size:15px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:24px}.hero{max-width:640px}.hero h1 span{display:block;color:var(--accent)}.rule{height:2px;width:62px;background:var(--accent);margin:30px 0}.pill{display:inline-block;font-size:15px;letter-spacing:.04em;border:1px solid #70dffb55;border-radius:30px;padding:10px 15px;margin:5px 5px 5px 0;color:#d9ecf7}.panel{max-width:900px;padding:36px 40px;background:#07101de8;border:1px solid #b0dbff20;border-radius:20px;box-shadow:0 12px 60px #0004}.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:30px}.item{border:1px solid #8cc9ef25;border-radius:13px;padding:22px;background:#10223988}.item p{font-size:19px;margin:10px 0 0}.index{font-size:14px;color:var(--accent);letter-spacing:.15em;margin-bottom:12px}.reveal a{color:var(--accent);text-decoration:none}.action{display:inline-block;border:1px solid #70dffb80;padding:13px 22px;border-radius:9px;font-size:20px;margin-top:14px}.action:hover{background:#70dffb22}.topbar{position:fixed;top:24px;left:30px;right:30px;display:flex;align-items:center;justify-content:space-between;z-index:5;font-size:12px;letter-spacing:.14em;color:#b5c7db}.topbar a{color:inherit;text-decoration:none}.nav{display:flex;gap:17px}.nav a[aria-current=true]{color:var(--accent)}.foot{position:fixed;left:30px;bottom:25px;color:#8aa2bb;font-size:12px;letter-spacing:.12em;z-index:4}.reveal .controls{right:25px;bottom:24px}.reveal .slide-number{background:transparent;color:#9eb8d0;right:100px;bottom:28px}.hero .hint{font-size:17px;color:#91aac4;margin-top:35px}body:not([data-page="0"]) #space{opacity:.42}#space{transition:opacity .7s} @media(max-width:650px){.topbar{left:15px;right:15px;top:15px}.nav{gap:9px;font-size:10px}.topbar .brand{display:none}.foot{left:15px;bottom:15px;font-size:9px}#fallback{right:3%;top:32%;width:65vw}.hero{max-width:720px}.reveal h1{font-size:82px}.reveal p{font-size:30px}}@media(prefers-reduced-motion:reduce){#fallback{animation:none}}
+</style>
 </head>
-<body>
-    <div id="text"></div>
-    <script>
-        var text = `
-        Welcome to My Website.
-		
-        My name is Mohammad Afhamisis. I am currently a researcher, working in
-        Luxembourg Institute of Science and Technology.
-        
-        This page is currently under construction.
-        So, for now, you can check my linkedin profile and contact me.
-        
-        Have a nice day!
-        
-        `;
-        var index = 0;
-        var delay = 50; // Adjust the delay between characters here (in milliseconds)
-
-        function typeText() {
-            var div = document.getElementById('text');
-            div.textContent += text[index];
-            index++;
-            if (index < text.length) {
-                setTimeout(typeText, delay);
-            } else {
-                // Text typing finished, now add the hyperlink
-                var link = document.createElement('a');
-                link.href = 'https://www.linkedin.com/in/mohammad-afhamisis/';
-                link.textContent = 'My LinkedIn Profile';
-                div.appendChild(link);
-            }
-        }
-        typeText();
-    </script>
-</p>
+<body data-page="0">
+<div id="space" aria-hidden="true"><div id="fallback"></div></div>
+<header class="topbar"><a class="brand" href="#/welcome">MA / RESEARCH PORTFOLIO</a><nav class="nav" aria-label="Main navigation"><a href="#/welcome">HOME</a><a href="#/about">ABOUT</a><a href="#/research">RESEARCH</a><a href="#/projects">PROJECTS</a><a href="#/contact">CONTACT</a></nav></header>
+<div class="reveal"><div class="slides">
+<section id="welcome"><div class="hero"><div class="eyebrow">Space · Science · Connectivity</div><h1>Mohammad <span>Afhamisis</span></h1><div class="rule"></div><p>Research &amp; Technology Scientist<br>Luxembourg Institute of Science and Technology</p><div><span class="pill">Satellite IoT</span><span class="pill">Non-Terrestrial Networks</span><span class="pill">LEO Systems</span></div><p class="hint">Explore my work &nbsp; → &nbsp; Use your arrow keys or swipe</p><a class="action" href="#/about">Discover more →</a></div></section>
+<section id="about"><div class="panel"><div class="eyebrow">01 / About</div><h2>Connecting Earth<br>and space.</h2><p>I am a researcher at the Luxembourg Institute of Science and Technology (LIST), exploring how satellite networks can extend connectivity beyond terrestrial infrastructure.</p><div class="cards"><div class="item"><h3>PhD</h3><p>Satellite IoT research · University of Luxembourg</p></div><div class="item"><h3>Engineering</h3><p>Wireless communications, satellite systems and research &amp; development.</p></div></div></div></section>
+<section id="research"><div class="panel"><div class="eyebrow">02 / Research interests</div><h2>Beyond terrestrial networks.</h2><div class="cards"><div class="item"><div class="index">01</div><h3>Satellite IoT</h3><p>Low-power, wide-area connectivity via satellite.</p></div><div class="item"><div class="index">02</div><h3>Non-Terrestrial Networks</h3><p>Satellite and terrestrial network integration.</p></div><div class="item"><div class="index">03</div><h3>LoRaWAN &amp; LPWAN</h3><p>Protocols, scheduling and efficient connectivity.</p></div><div class="item"><div class="index">04</div><h3>Simulation &amp; Testbeds</h3><p>End-to-end modelling, prototyping and performance evaluation.</p></div></div></div></section>
+<section id="projects"><div class="panel"><div class="eyebrow">03 / Selected research</div><h2>From concepts to systems.</h2><div class="cards"><div class="item"><h3>SALSA</h3><p>Scheduling LoRa transmissions toward LEO satellites.</p></div><div class="item"><h3>LORSAT</h3><p>LoRaWAN satellite backhaul experimentation.</p></div><div class="item"><h3>MULTIPASS</h3><p>Multi-layer IoT, UAV and satellite connectivity.</p></div><div class="item"><h3>Satellite IoT Testbeds</h3><p>Research on network architectures, emulation and interoperability.</p></div></div></div></section>
+<section id="contact"><div class="panel"><div class="eyebrow">04 / Contact</div><h2>Let's connect.</h2><p>Interested in satellite communications, research collaboration or future connectivity systems?</p><a class="action" href="https://www.linkedin.com/in/mohammad-afhamisis/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a> <a class="action" href="mailto:mohammad.afhamisis@list.lu">Email ↗</a><p style="font-size:17px;margin-top:35px">Based in Luxembourg · Research &amp; Technology</p></div></section>
+</div></div>
+<div class="foot">LUXEMBOURG &nbsp; / &nbsp; SPACE &amp; CONNECTIVITY</div>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.2.1/dist/reveal.js"></script>
+<script>
+Reveal.initialize({width:1280,height:720,margin:.1,hash:true,controls:true,progress:true,slideNumber:'c/t',transition:'slide',center:true,touch:true});
+function update(){const i=Reveal.getIndices().h;document.body.dataset.page=i;document.querySelectorAll('.nav a').forEach((a,j)=>a.setAttribute('aria-current',String(i===j)));}Reveal.on('ready',update);Reveal.on('slidechanged',update);
+</script>
+<script type="module">
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.module.js';
+try {
+const host=document.getElementById('space');const renderer=new THREE.WebGLRenderer({alpha:true,antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setClearColor(0,0);host.appendChild(renderer.domElement);
+const scene=new THREE.Scene();const camera=new THREE.PerspectiveCamera(42,1,.1,100);camera.position.z=10;
+const system=new THREE.Group();scene.add(system);const globe=new THREE.Group();system.add(globe);globe.rotation.z=.16;
+const material=new THREE.MeshPhongMaterial({color:0xffffff,shininess:12});const earth=new THREE.Mesh(new THREE.SphereGeometry(2,80,64),material);globe.add(earth);
+const loader=new THREE.TextureLoader();loader.load('https://cdn.jsdelivr.net/npm/three-globe@2.31.1/example/img/earth-blue-marble.jpg',t=>{t.colorSpace=THREE.SRGBColorSpace;material.map=t;material.needsUpdate=true;document.getElementById('fallback').style.display='none';},undefined,()=>{material.color.set(0x24649b);document.getElementById('fallback').style.display='none';});
+scene.add(new THREE.AmbientLight(0xb9d7ff,1.15));const sun=new THREE.DirectionalLight(0xfff4e3,2.4);sun.position.set(-5,3,7);scene.add(sun);
+const atmosphere=new THREE.Mesh(new THREE.SphereGeometry(2.07,64,48),new THREE.ShaderMaterial({transparent:true,side:THREE.BackSide,depthWrite:false,uniforms:{},vertexShader:'varying vec3 n; varying vec3 v; void main(){ vec4 p=modelViewMatrix*vec4(position,1.); n=normalize(normalMatrix*normal); v=normalize(-p.xyz); gl_Position=projectionMatrix*p; }',fragmentShader:'varying vec3 n; varying vec3 v; void main(){float a=pow(1.0-abs(dot(normalize(n),normalize(v))),2.3);gl_FragColor=vec4(0.18,0.65,1.0,a*0.8);}'}));system.add(atmosphere);
+const orbits=[];for(let i=0;i<3;i++){const orbit=new THREE.Group();orbit.rotation.set(.7+i*.65,.3+i*.8,.2+i*.45);system.add(orbit);const radius=2.65+i*.28;const points=[];for(let j=0;j<=180;j++){const a=j*Math.PI/90;points.push(new THREE.Vector3(Math.cos(a)*radius,Math.sin(a)*radius,0));}orbit.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(points),new THREE.LineBasicMaterial({color:0x68d8ff,transparent:true,opacity:.32})));const sat=new THREE.Mesh(new THREE.SphereGeometry(.045,12,12),new THREE.MeshBasicMaterial({color:0xa9f4ff}));orbit.add(sat);orbits.push({sat,radius});}
+const stars=[];for(let i=0;i<1700;i++)stars.push((Math.random()-.5)*95,(Math.random()-.5)*60,-5-Math.random()*65);const sg=new THREE.BufferGeometry();sg.setAttribute('position',new THREE.Float32BufferAttribute(stars,3));scene.add(new THREE.Points(sg,new THREE.PointsMaterial({color:0xa5c7ef,size:.065,transparent:true,opacity:.75})));
+function resize(){camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);system.position.set(camera.aspect<.9?.65:camera.aspect*1.35,camera.aspect<.9?1.15:0,0);system.scale.setScalar(camera.aspect<.9?.68:1);}addEventListener('resize',resize);resize();
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;let start=performance.now();renderer.setAnimationLoop(now=>{const t=reduced?0:(now-start)/1000;earth.rotation.y=t*.095;orbits.forEach(({sat,radius},i)=>{const a=t*(.22+i*.035)+i*2.1;sat.position.set(Math.cos(a)*radius,Math.sin(a)*radius,0);});renderer.render(scene,camera);});
+}catch(e){console.warn('3D rendering unavailable:',e);}
+</script>
 </body>
 </html>
