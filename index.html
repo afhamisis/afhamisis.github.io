@@ -9,6 +9,37 @@
 <style>
 :root{--accent:#70dffb;--muted:#a2b3c9;--r-main-font:system-ui,sans-serif;--r-main-color:#eef5ff;--r-background-color:transparent;--r-link-color:#70dffb;--r-controls-color:#70dffb;--r-progress-color:#70dffb}
 *{box-sizing:border-box}body{margin:0;background:#030813;color:#eef5ff;font-family:system-ui,sans-serif}#space{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 75% 48%,#112c47 0%,#060e20 45%,#030813 80%)}#space canvas{display:block;width:100%;height:100%}#fallback{position:absolute;width:min(42vw,60vh);aspect-ratio:1;right:9%;top:50%;transform:translateY(-50%);border-radius:50%;background:#123a64 url('https://cdn.jsdelivr.net/npm/three-globe@2.31.1/example/img/earth-blue-marble.jpg') repeat-x center/200% 100%;box-shadow:inset -50px -12px 85px #000b,0 0 45px #48baff55;animation:rotate 65s linear infinite}@keyframes rotate{to{background-position:200% center}}.reveal{position:relative;z-index:2}.reveal .slides{text-align:left}.reveal h1,.reveal h2,.reveal h3{margin:0;color:#f5f8ff;line-height:1.08;letter-spacing:-.04em}.reveal h1{font-size:76px;font-weight:650}.reveal h2{font-size:57px;font-weight:620}.reveal h3{font-size:25px;letter-spacing:-.02em}.reveal p{font-size:25px;line-height:1.55;color:var(--muted);margin:18px 0}.eyebrow{font-size:15px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:24px}.hero{max-width:640px}.hero h1 span{display:block;color:var(--accent)}.rule{height:2px;width:62px;background:var(--accent);margin:30px 0}.pill{display:inline-block;font-size:15px;letter-spacing:.04em;border:1px solid #70dffb55;border-radius:30px;padding:10px 15px;margin:5px 5px 5px 0;color:#d9ecf7}.panel{max-width:900px;padding:36px 40px;background:#07101de8;border:1px solid #b0dbff20;border-radius:20px;box-shadow:0 12px 60px #0004}.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:30px}.item{border:1px solid #8cc9ef25;border-radius:13px;padding:22px;background:#10223988}.item p{font-size:19px;margin:10px 0 0}.index{font-size:14px;color:var(--accent);letter-spacing:.15em;margin-bottom:12px}.reveal a{color:var(--accent);text-decoration:none}.action{display:inline-block;border:1px solid #70dffb80;padding:13px 22px;border-radius:9px;font-size:20px;margin-top:14px}.action:hover{background:#70dffb22}.topbar{position:fixed;top:24px;left:30px;right:30px;display:flex;align-items:center;justify-content:space-between;z-index:5;font-size:12px;letter-spacing:.14em;color:#b5c7db}.topbar a{color:inherit;text-decoration:none}.nav{display:flex;gap:17px}.nav a[aria-current=true]{color:var(--accent)}.foot{position:fixed;left:30px;bottom:25px;color:#8aa2bb;font-size:12px;letter-spacing:.12em;z-index:4}.reveal .controls{right:25px;bottom:24px}.reveal .slide-number{background:transparent;color:#9eb8d0;right:100px;bottom:28px}.hero .hint{font-size:17px;color:#91aac4;margin-top:35px}body:not([data-page="0"]) #space{opacity:.42}#space{transition:opacity .7s} @media(max-width:650px){.topbar{left:15px;right:15px;top:15px}.nav{gap:9px;font-size:10px}.topbar .brand{display:none}.foot{left:15px;bottom:15px;font-size:9px}#fallback{right:3%;top:32%;width:65vw}.hero{max-width:720px}.reveal h1{font-size:82px}.reveal p{font-size:30px}}@media(prefers-reduced-motion:reduce){#fallback{animation:none}}
+
+/* Responsive portrait presentation */
+html, body { background: #030813 !important; }
+.reveal { background: transparent !important; }
+.reveal .controls { color: var(--accent); }
+@media (orientation: portrait) {
+  .topbar { top: 16px; left: 12px; right: 12px; justify-content: center; }
+  .topbar .brand { display: none; }
+  .nav { gap: clamp(7px, 2.5vw, 18px); font-size: clamp(9px, 2.7vw, 13px); }
+  .foot { left: 14px; bottom: 14px; font-size: 9px; }
+  #fallback { width: min(57vw, 31vh); right: auto; left: 50%; top: 26%; transform: translate(-50%, -50%); }
+  .hero { max-width: none; text-align: center; padding-top: 350px; }
+  .reveal h1 { font-size: 77px; }
+  .hero .rule { margin: 20px auto; }
+  .hero .eyebrow { margin-bottom: 14px; }
+  .reveal p { font-size: 30px; line-height: 1.4; margin: 15px 0; }
+  .hero .hint { margin-top: 20px; font-size: 23px; }
+  .pill { font-size: 21px; padding: 8px 12px; }
+  .action { font-size: 28px; margin-top: 8px; }
+  .panel { max-width: none; padding: 32px; }
+  .reveal h2 { font-size: 62px; }
+  .reveal h3 { font-size: 30px; }
+  .cards { grid-template-columns: 1fr; gap: 12px; margin-top: 22px; }
+  .item { padding: 18px 22px; }
+  .item p { font-size: 27px; margin-top: 6px; }
+  .eyebrow, .index { font-size: 22px; }
+  .index { margin-bottom: 6px; }
+  body:not([data-page="0"]) #space { opacity: .3; }
+  .reveal .controls { right: 12px; bottom: 28px; }
+  .reveal .slide-number { right: 70px; bottom: 16px; }
+}
 </style>
 </head>
 <body data-page="0">
@@ -24,7 +55,11 @@
 <div class="foot">LUXEMBOURG &nbsp; / &nbsp; SPACE &amp; CONNECTIVITY</div>
 <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.2.1/dist/reveal.js"></script>
 <script>
-Reveal.initialize({width:1280,height:720,margin:.1,hash:true,controls:true,progress:true,slideNumber:'c/t',transition:'slide',center:true,touch:true});
+const portrait = matchMedia('(orientation: portrait)');
+function dimensions(){return portrait.matches ? {width:720,height:Math.max(1080,Math.min(1500,720*innerHeight/innerWidth)),margin:.10} : {width:1280,height:720,margin:.1};}
+Reveal.initialize({...dimensions(),scrollActivationWidth:0,hash:true,controls:true,progress:true,slideNumber:'c/t',transition:'slide',center:true,touch:true});
+let resizeTimer;
+addEventListener('resize',()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{if(Reveal.isReady()){Reveal.configure(dimensions());Reveal.layout();}},100);});
 function update(){const i=Reveal.getIndices().h;document.body.dataset.page=i;document.querySelectorAll('.nav a').forEach((a,j)=>a.setAttribute('aria-current',String(i===j)));}Reveal.on('ready',update);Reveal.on('slidechanged',update);
 </script>
 <script type="module">
@@ -39,7 +74,7 @@ scene.add(new THREE.AmbientLight(0xb9d7ff,1.15));const sun=new THREE.Directional
 const atmosphere=new THREE.Mesh(new THREE.SphereGeometry(2.07,64,48),new THREE.ShaderMaterial({transparent:true,side:THREE.BackSide,depthWrite:false,uniforms:{},vertexShader:'varying vec3 n; varying vec3 v; void main(){ vec4 p=modelViewMatrix*vec4(position,1.); n=normalize(normalMatrix*normal); v=normalize(-p.xyz); gl_Position=projectionMatrix*p; }',fragmentShader:'varying vec3 n; varying vec3 v; void main(){float a=pow(1.0-abs(dot(normalize(n),normalize(v))),2.3);gl_FragColor=vec4(0.18,0.65,1.0,a*0.8);}'}));system.add(atmosphere);
 const orbits=[];for(let i=0;i<3;i++){const orbit=new THREE.Group();orbit.rotation.set(.7+i*.65,.3+i*.8,.2+i*.45);system.add(orbit);const radius=2.65+i*.28;const points=[];for(let j=0;j<=180;j++){const a=j*Math.PI/90;points.push(new THREE.Vector3(Math.cos(a)*radius,Math.sin(a)*radius,0));}orbit.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(points),new THREE.LineBasicMaterial({color:0x68d8ff,transparent:true,opacity:.32})));const sat=new THREE.Mesh(new THREE.SphereGeometry(.045,12,12),new THREE.MeshBasicMaterial({color:0xa9f4ff}));orbit.add(sat);orbits.push({sat,radius});}
 const stars=[];for(let i=0;i<1700;i++)stars.push((Math.random()-.5)*95,(Math.random()-.5)*60,-5-Math.random()*65);const sg=new THREE.BufferGeometry();sg.setAttribute('position',new THREE.Float32BufferAttribute(stars,3));scene.add(new THREE.Points(sg,new THREE.PointsMaterial({color:0xa5c7ef,size:.065,transparent:true,opacity:.75})));
-function resize(){camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);system.position.set(camera.aspect<.9?.65:camera.aspect*1.35,camera.aspect<.9?1.15:0,0);system.scale.setScalar(camera.aspect<.9?.68:1);}addEventListener('resize',resize);resize();
+function resize(){camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);const vertical=innerHeight>innerWidth;system.position.set(vertical?0:camera.aspect*1.35,vertical?1.95:0,0);system.scale.setScalar(vertical?Math.min(.62,camera.aspect*1.08):1);}addEventListener('resize',resize);resize();
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;let start=performance.now();renderer.setAnimationLoop(now=>{const t=reduced?0:(now-start)/1000;earth.rotation.y=t*.095;orbits.forEach(({sat,radius},i)=>{const a=t*(.22+i*.035)+i*2.1;sat.position.set(Math.cos(a)*radius,Math.sin(a)*radius,0);});renderer.render(scene,camera);});
 }catch(e){console.warn('3D rendering unavailable:',e);}
 </script>
